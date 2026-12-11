@@ -1,0 +1,26 @@
+---
+title: "Feedback to GoingCrazzy Team"
+author: "Team ConRR Pirates"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Feedback
+
+## Statistics
+RQ1: For the binary logistic regression, we think you made a great effort in such a brief time period. It’s not clear if you intended to a little more model-testing, though, inclusive of the Hosmer-Lemeshow test for Goodness-of-Fit, perhaps after including a few predicted probability histograms by outcome. 
+
+RQ2: For the prevalence analysis, we agree that the NAs may have created an issue for you. However, it’s unclear why you are using a binary logistic regression analysis to assess prevalence. It seems that a starting point would have been to obtain a proportion and correspondence 95% CI, so as to address the fundamental question in the first instance. 
+
+RQ3: Would an ANOVA be helpful in comparing regions according to age across different regions? First, you would have some model assumptions testing to consider, including Normality of residuals and homoscedasticity of residuals. Therefore, this would be challenging to achieve in the available time unless you were already fluent in performing these procedures in R. You might also want to do pairwise comparisons across regions and use a correction for the overall inflated Type I error rate (the familywise error rate).
+
+## Reproducibility of Goingcrazzy: 
+The codes prior to Task 2 runed well locally in my computer environment using the original datasets provided and my Team’s data for region z. This means that your codes have reproducibility when we have same files with same names. As you also noted, there are some problems with the codes of task 2. They didn’t run on your computers, and it didn’t run on ours too. We would suspect that if correct codes were given, we are able to reproduce the whole statistical analysis you were considering. 
+
+## Documentation: 
+You are trying to do a clear documentation throughout your working. Your instructions are clear for most of time, except for the lines of ordering the SouthEast dataset without ID. We could guess what the intentions of the analysts were, but our guesses could not be confirmed with your comments as you didn’t have notes for that section. There are also some confusions with the SouthEast_noID [,c(1, 8, 2, 3, 4, 5, 6, 7)] command, we were not sure why it is runed with the order 1,8,2,3,4,5,6,7. Lastly, it is very nice that you noticed the other collaborators or checkers that there are codes that have errors and your thoughts on analysing the data to answer question 3. 
+
